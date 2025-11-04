@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanato</title>
+    <!-- Google Fonts: Noto Sans JP (日本語対応のクールなフォント) -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        /* 全体のベース */
+        :root{
+            --bg:#0b1220;
+            --fg:#e6eef6;
+        }
+        html,body{height:100%;}
+        body{
+            margin:0;
+            font-family: 'Noto Sans JP', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+            background: radial-gradient(1200px 600px at 10% 10%, #071129 0%, rgba(11,18,32,1) 25%, var(--bg) 100%);
+            color:var(--fg);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            -webkit-font-smoothing:antialiased;
+            -moz-osx-font-smoothing:grayscale;
+        }
+        p{
+            margin:0;
+            font-weight:900;
+            font-size:clamp(2rem, 6vw, 4.5rem);
+            line-height:1;
+            letter-spacing:0.02em;
+            /* グラデーション文字 */
+            background: linear-gradient(90deg, #ff7a18 0%, #af002d 50%, #319197 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent; /* 背景グラデーションで文字色を表現 */
+            text-shadow: 0 6px 30px rgba(0,0,0,0.45);
+            padding: .5rem 1rem;
+            border-radius: 0.6rem;
+        }
+        /* レスポンシブな小画面向け調整 */
+        @media (max-width:420px){
+            p{font-size:2rem}
+        }
+    </style>
+</head>
+<body>
+    <p>kanato様かっこいい</p>
+</body>
+</html>
